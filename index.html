@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JD Bank - Dashboard</title>
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<div class="jd-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="jd-sidebar">
+    <h2>JD Bank</h2>
+    <ul>
+      <li class="active" data-view="Dashboard">Dashboard</li>
+      <li data-view="Transfer">Transferencias</li>
+      <li data-view="Movements">Movimientos</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="jd-main">
+
+    <header class="jd-header">
+      <h1 id="jdViewTitle">Dashboard</h1>
+      <button id="jdThemeToggle" class="jd-btn">Cambiar tema</button>
+    </header>
+
+    <!-- DASHBOARD VIEW -->
+    <section id="jdViewDashboard" class="jd-view">
+      <section class="jd-cards">
+        <div id="balanceCard"></div>
+        <div id="incomeCard"></div>
+        <div id="expenseCard"></div>
+      </section>
+
+      <section class="jd-chart-section">
+        <h2>Resumen Financiero</h2>
+        <canvas id="jdChart"></canvas>
+      </section>
+    </section>
+
+    <!-- TRANSFER VIEW -->
+    <section id="jdViewTransfer" class="jd-view hidden">
+      <h2>Realizar Transferencia</h2>
+
+      <form id="jdTransferForm">
+        <input type="text" id="jdRecipient" placeholder="Destinatario" required>
+        <input type="number" id="jdAmount" placeholder="Monto" required min="1">
+        <button type="submit" class="jd-btn">Enviar</button>
+      </form>
+
+      <h3>Historial de Transferencias</h3>
+      <div id="jdTransferList"></div>
+    </section>
+
+    <!-- MOVEMENTS VIEW -->
+    <section id="jdViewMovements" class="jd-view hidden">
+      <h2>Movimientos</h2>
+      <div id="jdTransactionList"></div>
+    </section>
+
+  </main>
+</div>
+
+<div id="jdNotifications"></div>
+
+<script src="js/components.js"></script>
+<script src="js/api.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

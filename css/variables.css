@@ -1,0 +1,40 @@
+:root {
+  --jd-primary: #BD8E24;
+  --jd-primary-hover: #a5781e;
+
+  --jd-success: #16a34a;
+  --jd-danger: #dc2626;
+
+  --jd-bg: #f9f6ef;
+  --jd-card: #ffffff;
+  --jd-text: #1f2937;
+
+  --jd-sidebar-bg: #BD8E24;
+  --jd-sidebar-text: #ffffff;
+
+  --jd-btn-bg: #BD8E24;
+  --jd-btn-text: #ffffff;
+
+  --jd-transition: 0.25s ease;
+}
+
+/* DARK MODE */
+body.dark {
+  --jd-bg: #0f172a;
+  --jd-card: #1e293b;
+  --jd-text: #f1f5f9;
+
+  --jd-sidebar-bg: #111827;
+  --jd-sidebar-text: #f1f5f9;
+
+  --jd-btn-bg: #334155;
+  --jd-btn-text: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--jd-bg);
+  color: var(--jd-text);
+  transition: background var(--jd-transition), color var(--jd-transition);
+}

@@ -1,0 +1,67 @@
+.jd-btn {
+  padding: 10px 16px;
+  background: var(--jd-btn-bg);
+  color: var(--jd-btn-text);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: var(--jd-transition);
+}
+
+.jd-btn:hover {
+  background: var(--jd-primary-hover);
+}
+
+.jd-card {
+  background: var(--jd-card);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+  transition: var(--jd-transition);
+}
+
+.jd-card:hover {
+  transform: translateY(-2px);
+}
+
+.jd-amount {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.jd-positive {
+  color: var(--jd-success);
+}
+
+.jd-negative {
+  color: var(--jd-danger);
+}
+
+.jd-transaction {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  background: var(--jd-card);
+  margin-bottom: 10px;
+  border-radius: 6px;
+  transition: var(--jd-transition);
+}
+
+.jd-transaction:hover {
+  background: rgba(0,0,0,0.03);
+}
+
+.jd-notification {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 20px;
+  color: white;
+  border-radius: 6px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
